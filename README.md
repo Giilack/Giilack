@@ -50,13 +50,11 @@ Las demos entran sin cuenta y usan datos ficticios. En el portafolio también es
 <img src="https://giilack.github.io/img/logos/git.svg" width="36" height="36" alt="Git" title="Git">
 </p>
 
-| | |
-|---|---|
-| **Diseño UI/UX** | Figma, wireframes, prototipado, pruebas SUS, heurísticas de Nielsen, WCAG 2.2 |
-| **Frontend** | HTML, CSS, JavaScript, TypeScript, React, Angular, Tailwind CSS, Vite |
-| **Backend y datos** | Java, Spring Boot, API REST, JWT, PostgreSQL, MySQL, SQL Server |
-| **Herramientas** | Git, GitHub Actions, Docker, Vercel, Render |
-| **Gestión** | Scrum, Kanban, GitFlow, COBIT 2019, ISO 22301 |
+- **Diseño UI/UX:** Figma, wireframes, prototipado, pruebas SUS, heurísticas de Nielsen, WCAG 2.2
+- **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Angular, Tailwind CSS, Vite
+- **Backend y datos:** Java, Spring Boot, API REST, JWT, PostgreSQL, MySQL, SQL Server
+- **Herramientas:** Git, GitHub Actions, Docker, Vercel, Render
+- **Gestión:** Scrum, Kanban, GitFlow, COBIT 2019, ISO 22301
 
 ## Formación
 
